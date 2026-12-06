@@ -1,0 +1,5 @@
+Initial 1.0.0 release of HiveLedger:
+- Glove-friendly rapid hive inspections and queen tracking
+- Varroa monitoring and treatment safety guardrails
+- Seasonal analytics, photo logs, and PDF/CSV exports
+- 100% offline with zero network permissions

@@ -1,0 +1,18 @@
+HiveLedger is an offline-first beekeeping management app built for apiary work in the field, featuring glove-friendly rapid hive inspections, Varroa mite monitoring, treatment safety guardrails, and seasonal harvest records.
+
+Key features:
+- Multi-apiary and multi-hive organization with queen lineage and status tracking
+- Glove-friendly rapid inspection entry with brood, stores, temperament, and queen-sighting checklists
+- Varroa mite count logging (alcohol wash, sugar roll, sticky board) with threshold alerts
+- Treatment logs with honey-super withdrawal period safety guardrails
+- Inspection photo attachments and optional GPS apiary coordinates
+- Local inspection and treatment follow-up reminders
+- Seasonal analytics plus PDF and CSV record exports
+
+Privacy and permissions:
+- Zero network access: INTERNET and ACCESS_NETWORK_STATE permissions are explicitly removed at build time
+- Camera is used only for attaching hive inspection photos locally
+- Location is optional and used only to record apiary GPS coordinates on-device
+- Notifications and exact-alarm permissions power local beekeeping task reminders
+
+Licensed under the GNU General Public License v3.0 or later.

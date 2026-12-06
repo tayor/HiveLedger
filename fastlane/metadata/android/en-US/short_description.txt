@@ -1,0 +1,1 @@
+Offline beekeeping manager with hive inspections, Varroa logs, and exports.
